@@ -17,7 +17,7 @@ var PARTNERS = [
   {name:"Promodul_uz",     instagram:"promodul_uz",    site:"",                       logo:"promodul.webp"},
   {name:"ifixitpro.uz",    instagram:"ifixitpro.uz",   site:"https://ifixitpro.uz",   logo:"ifixitpro.webp"},
   {name:"iproservice.uz",  instagram:"iproservice.uz", site:"https://iproservice.uz", logo:"iproservice.webp"},
-  {name:"TehnoMobile",     instagram:"tehnmobile",     site:"https://www.tehnomobile.uz", telegram:"tehnomobile", extra:{label:"Dilshod", url:"https://instagram.com/dilshod.techexpert"}, logo:"tehnomobile.webp"}
+  {name:"TehnoMobile",     instagram:"tehnomobile",    site:"https://www.tehnomobile.uz", telegram:"tehnomobile", extra:{label:"Dilshod", url:"https://instagram.com/dilshod.techexpert"}, logo:"tehnomobile.webp"}
 ];
 
 var APP_BASE=(function(){
