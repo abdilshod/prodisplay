@@ -6,7 +6,13 @@ PROdispley — Toshkentda smartfonlarning istalgan murakkablikdagi nosozligini t
 
 ## Asosiy ma'lumotlar / Основное
 - Manzil / Адрес: Toshkent sh., Malika bozori, Mekato savdo markazi (BTS uchun: Malika bozori, 1-sektsiya)
-- Telefon: +998 90 936 56 56
+- Telefonlar / Телефоны:
+  - Asosiy / Основной: +998 90 936 56 56
+  - Apple xizmati / Сервис Apple: +998 94 601 56 56
+  - Rahbar / Руководитель: +998 94 571 50 71
+  - Qabul bo'limi / Отдел приёма: +998 94 572 50 71
+  - Mijozlar bilan ishlash bo'limi / Отдел работы с клиентами: +998 94 573 50 71
+  - Sotuv bo'limi / Отдел продаж: +998 94 575 50 71
 - Ish vaqti / Часы работы: 10:00–21:00, juma — dam olish / пятница — выходной
 - Jamoa / Команда: 17 muhandis / 17 инженеров, 15+ yillik tajriba / 15+ лет опыта
 - Tillar / Языки: o'zbek (/), rus (/ru/)

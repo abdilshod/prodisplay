@@ -51,7 +51,7 @@ function renderPartners(labels){
   document.querySelectorAll("[data-tel]").forEach(function(a){if(p)a.href="tel:"+p});
   document.querySelectorAll("[data-tg]").forEach(function(a){if(t)a.href="https://t.me/"+t;else if(p)a.href="https://t.me/"+p;else a.style.display="none"});
   var A=document.getElementById("phoneA");
-  if(A){if(p){A.href="tel:"+p;A.textContent=p.replace(/^(\+998)(\d{2})(\d{3})(\d{2})(\d{2})$/,"$1 $2 $3 $4 $5")}else document.getElementById("r1").style.display="none"}
+  if(A){if(p){A.href="tel:"+p;A.textContent=p.replace(/^(\+998)(\d{2})(\d{3})(\d{2})(\d{2})$/,"$1 $2 $3 $4 $5")}else{var r1=document.getElementById("r1");if(r1)r1.style.display="none"}}
   var B=document.getElementById("tgA");
   if(B&&t){B.href="https://t.me/"+t;B.textContent="@"+t;document.getElementById("r2").style.display="contents"}
   var C=document.getElementById("igA");
